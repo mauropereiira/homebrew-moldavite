@@ -1,9 +1,9 @@
 cask "moldavite" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.11.0"
-  sha256 arm:   "6bf21b12e189aa08d0a9c3e02045ddaacef9540e1ff6707d58069f96aecf7381",
-         intel: "7a51ccf21df62d5029b7d962596d3018269aa6d7edfdd62cb00394e22e7fc5a2"
+  version "2.12.0"
+  sha256 arm:   "4f52d614ceacf2a38fdff47a4d7d6da0abcc398cca0a0c494129b36a00af8f97",
+         intel: "173d3a87cf65930535f34d0bced8cd7be3cc223d0e1ed08cd6ae9ffa4167d194"
 
   # The tag carries a "v" prefix; the filenames do not.
   url "https://github.com/mauropereiira/Moldavite/releases/download/v#{version}/Moldavite_#{version}_#{arch}.dmg"
